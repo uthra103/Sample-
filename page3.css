@@ -1,0 +1,82 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Raleway", sans-serif;
+}
+
+body {
+  background-color: rgb(190, 190, 190);
+}
+
+.header-div1 {
+  background-color: rgb(100, 100, 100);
+  color: white;
+  padding: 15px;
+
+}
+
+
+h1 {
+  text-align: center;
+}
+
+h3 {
+  text-align: left;
+  font-size: small;
+}
+
+.row {
+  background-color: rgb(255, 255, 255);
+  width: 100%;
+  height: auto;
+  display: flex;
+  align-items: row;
+  justify-content: space-between;
+}
+
+.col {
+  background-color: rgb(120, 120, 120);
+  margin: 8px;
+
+  height: 343px;
+}
+
+img {
+  width: 201px;
+  height: 250px;
+  padding: 10px;
+}
+
+img:hover {
+  transform: scale(1.1);
+}
+
+.col:hover {
+  box-shadow: 2px 4px 6px black;
+}
+
+h3 {
+  text-align: center;
+  font-style: bold;
+}
+
+p {
+  margin: 10 px;
+}
+
+span {
+  color: rgb(253, 253, 253);
+}
+
+button {
+  width: 80px;
+  height: 30px;
+  background-color: rgb(0, 0, 0);
+  color: aliceblue;
+  cursor: pointer;
+  border-radius: 20%;
+  margin-left: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

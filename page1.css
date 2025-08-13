@@ -1,0 +1,90 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Raleway", sans-serif;
+}
+
+body {
+  background-color: rgb(190, 190, 190);
+}
+
+.header-div1 {
+  background-color: rgb(100, 100, 100);
+  color: white;
+  padding: 15px;
+
+}
+
+
+h1 {
+  text-align: center;
+}
+
+.header-div3 {
+  background-color: rgb(190, 190, 190);
+  width: 100%;
+  height: 21px;
+  padding: 5px;
+  font-size: 14px;
+}
+
+.span1 {
+  color: rgb(190, 190, 190);
+}
+
+.banner {
+  background-color: #CBD2DA;
+  width: 100%;
+  height: 400px;
+}
+
+.banner-image img {
+  width: 500px;
+  height: 500px;
+  padding: 100px 50px;
+  ;
+}
+
+.banner-text {
+  width: 50%;
+  color: #333;
+  text-align: center;
+  padding: 100px 50px 500px;
+  margin-top: 200px;
+}
+
+.banner-text h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.banner-text h1 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.banner-text button {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: black;
+  color: rgb(255, 255, 255);
+  border: none;
+  cursor: pointer;
+
+}
+
+.banner-text button:hover {
+  transform: scale(1.1);
+}
+
+
+a {
+  color: rgb(255, 255, 255);
+  /* Change to any color you want */
+}
+
+.banner-image img,
+.banner-text {
+  display: inline-block;
+  vertical-align: top;
+}
